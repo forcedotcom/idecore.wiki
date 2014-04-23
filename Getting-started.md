@@ -15,7 +15,10 @@ Select all the projects from this ide.core repository. These are the plug-ins th
 ### Installing Dependencies
 
 1. Open the file ForceIDE_Eclipse42.target in Eclipse.
+1. Give it some time to refresh the list of plug-ins and features. You need to let this step complete first before proceeding. You can monitor the progress on the bottom right corner of your screen.
 1. Once opened, click on the link "Set as Target Platform" on the upper right corner of the editor (see screenshot below). This will import the necessary prerequisite plug-ins for you. This takes about 5 minutes.
 1. At this point, the workspace will build successfully, albeit with many warnings. You might also notice that we are importing some plug-ins such as SWTBot that is not directly reference from ide.core. That's correct. These are the plug-ins that are required for the tests in the other projects.
+
+![Set as target platform](images/targetplatform.png)
 
 ### Launching
