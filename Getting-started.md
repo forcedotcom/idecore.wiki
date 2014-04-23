@@ -1,3 +1,16 @@
+### Learning about Git
+
+If you are new to Git and Github, you might consider following along
+this [interactive tutorial](http://try.github.io/levels/1/challenges/1)
+or this [guide](https://help.github.com/categories/54/articles) from
+GitHub.
+
+### Learning about Eclipse development
+
+If you are new to Eclipse RCP and RAP development, you might consider
+getting a copy of [Eclipse Plug-ins 3rd
+Edition](http://www.qualityeclipse.com/).
+
 ### Set up Eclipse for Development
 
 We are using Eclipse Juno 4.2 as our target platform. As long as we are
@@ -15,12 +28,6 @@ https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/kepler
 Regardless of which version of Eclipse you use, ensure that you are
 building with Java 7 (we do not support Java 8 yet and we are
 deprecating support for Java 6).
-
-### Learning about Eclipse development
-
-If you are new to Eclipse RCP and RAP development, you might consider
-getting a copy of [Eclipse Plug-ins 3rd
-Edition](http://www.qualityeclipse.com/).
 
 ### Import projects
 
