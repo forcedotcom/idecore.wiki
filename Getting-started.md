@@ -2,13 +2,17 @@
 
 We are using Eclipse Juno 4.2 as our target platform. As long as we are not using any special features, we should be able to easily support all Eclipse 4.x versions this way. We are not going to support the older Eclipse 3.x versions anymore. Eventually, the goal is to migrate completely to the E4 Platform.
 
-You should download the Eclipse IDE for RCP and RAP Developers from http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/junosr2.
+You should download the Eclipse IDE for RCP and RAP Developers from http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/junosr2. 
 
-Ensure that you are building with Java 7 (we do not support Java 8 yet and we are deprecating support for Java 6).
+You can _also_ use the Eclipse IDE for RCP and RAP Developers from https://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/keplerr.
+
+Regardless of which version of Eclipse you use, ensure that you are building with Java 7 (we do not support Java 8 yet and we are deprecating support for Java 6).
 
 ### Import projects
 
-From Eclipse, do File > Import > General > Existing Projects into Workspace.
+1. Clone this repository.
+1. Create a new workspace for working with the Force.com IDE. This ensures that you can set up a new Target Platform for the plug-ins and not interfere with your other projects.
+1. From Eclipse, do File > Import > General > Existing Projects into Workspace and import the projects from your cloned git repository.
 
 Select all the projects from this ide.core repository. These are the plug-ins that power the Force.com IDE. If you are an internal committer, you should have access to other repositories such as ide.test, ide.build, etc.
 
