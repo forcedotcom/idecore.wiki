@@ -1,11 +1,11 @@
-### Learning about Git
+### Learn about Git
 
 If you are new to Git and GitHub, you might consider completing
 this [interactive tutorial](http://try.github.io/levels/1/challenges/1)
 or this [guide](https://help.github.com/categories/54/articles) from
 GitHub.
 
-### Learning about Eclipse Development
+### Learn about Eclipse Development
 
 If you are new to Eclipse RCP and RAP development, you might consider
 purchasing a copy of [Eclipse Plug-ins 3rd
@@ -43,7 +43,7 @@ plug-ins that power the Force.com IDE. If you are an internal committer,
 you should have access to other repositories such as ide.test,
 ide.build, etc.
 
-### Installing Dependencies
+### Install Dependencies
 
 This step ensures that you are only referencing plug-ins and features
 that are available in Eclipse 4.2 (and not something that's only available in a
@@ -65,7 +65,7 @@ in the other projects.
 
 ![Set as target platform](images/targetplatform.png)
 
-### Launching
+### Launch the Force.com IDE
 
 1. In Eclipse, choose **Run **> **Debug Configurations...**
 1. You should see the ForceComIDE launch configuration (see screenshot
