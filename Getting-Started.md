@@ -67,7 +67,7 @@ in the other projects.
 
 ### Launch the Force.com IDE
 
-1. In Eclipse, choose **Run **> **Debug Configurations...**
+1. In Eclipse, choose **Run ** > **Debug Configurations...**
 1. You should see the ForceComIDE launch configuration (see screenshot
    below).
 1. Launch the IDE in debug more.
