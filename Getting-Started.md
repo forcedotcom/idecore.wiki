@@ -35,8 +35,7 @@ deprecating support for Java 6).
 1. Create a new workspace for working with the Force.com IDE. This
    ensures that you can set up a new Target Platform for the plug-ins
 and not interfere with your other projects.
-1. In Eclipse, choose **File** > **Import **> **General** > **Existing Projects into**
-   **Workspace**. Import the projects from your cloned Git repository.
+1. In Eclipse, choose **File** > **Import** > **General** > **Existing Projects into Workspace**. Import the projects from your cloned Git repository.
 
 Select all of the projects from this ide.core repository. These are the
 plug-ins that power the Force.com IDE. If you are an internal committer,
@@ -67,7 +66,7 @@ in the other projects.
 
 ### Launch the Force.com IDE
 
-1. In Eclipse, choose **Run ** > **Debug Configurations...**
+1. In Eclipse, choose **Run** > **Debug Configurations...**
 1. You should see the ForceComIDE launch configuration (see screenshot
    below).
 1. Launch the IDE in debug more.
