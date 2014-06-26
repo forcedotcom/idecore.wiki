@@ -32,7 +32,7 @@ We will be using [pull requests](https://help.github.com/articles/using-pull-req
 
 ## How can I start contributing?
 
-Follow the [instructions][Getting-Started] on the wiki to check out the code and start building a version of the IDE locally. Once you have done that, peruse the issue tracker to find something that you can work on. We’ve provided a list of small but frequently requested features to get you started.
+Follow the [instructions](Getting-Started) on the wiki to check out the code and start building a version of the IDE locally. Once you have done that, peruse the issue tracker to find something that you can work on. We’ve provided a list of small but frequently requested features to get you started. When you are ready to submit you changes, please follow the guide on the [Contributing Code](Contributing-Code) page.
 
 If you have any questions, feel free to reach out to us.
 
@@ -60,7 +60,7 @@ Last but not least, if you wish, you can always tell your coder friends about th
 
 ## Where should I start with the code?
 
-For now, please see the [Getting Started Guide][Getting-Started] on the wiki. We will be adding more content soon. For now, please reach out to us if you have any questions.
+For now, please see the [Getting Started Guide](Getting-Started) on the wiki. We will be adding more content soon. For now, please reach out to us if you have any questions.
 
 ## Where are the tests?
 
