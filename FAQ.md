@@ -12,7 +12,7 @@ The current (and older) versions of the Force.com IDE are still available for do
 
 ## What about future versions of the IDE? How will I get access to them?
 
-We will still be maintaining and adding new features to the open-sourced Force.com IDE. When applicable, we will also be pulling in changes from the community. All of the source code will be made available on this GitHub repository. We will strive to be as transparent as possible when planning future development of the Force.com IDE.
+We will still be maintaining and adding new features to the open-source Force.com IDE. When applicable, we will also be pulling in changes from the community. All of the source code will be made available on this GitHub repository. We will strive to be as transparent as possible when planning future development of the Force.com IDE.
 
 You will be able to obtain future versions of the IDE using the usual <https://developer.salesforce.com/page/Force.com_IDE_Installation> link.
 
@@ -38,7 +38,7 @@ If you have any questions, feel free to reach out to us.
 
 ## Why won’t you accept my pull request?
 
-We will not be able to adopt and support all features, but we still want to encourage you to create them.  While we will always support a version of the plugin, the community can create a “community-supported” plugin which is a superset of the Salesforce-supported plugin.
+We will not be able to adopt and support all features, but we still want to encourage you to create them.  While we will always support a version of the plug-in, the community can also create a “community-supported” plugin which is a superset of the Salesforce-supported plug-in.
 
 ## How do I request a feature?
 
@@ -50,7 +50,7 @@ You can report bugs using the [issue tracker](https://github.com/forcedotcom/ide
 
 ## I cannot code. Can I still contribute?
 
-Certainly! There are several things you can help with. You can share with us how you are using the Force.com IDE and what features or documentation you would like to see. You can help translate labels into another language. Contact us on the developer forums if you’d like more information on the ways you can help advance this endeavor.
+Certainly! There are several things you can help with. You can share with us how you are using the Force.com IDE and what features or documentation you would like to see. You can help translate labels into another language. Contact us on the [developer forums](https://developer.salesforce.com/forums/#!/feedtype=POPULAR&criteria=ALLQUESTIONS) if you’d like more information on the ways you can help advance this endeavor.
 
 Additionally, you might be able to help answer some questions about the Force.com IDE on [stackexchange](http://salesforce.stackexchange.com/questions/tagged/eclipse) or the [developer forums](https://developer.salesforce.com/forums/#!/feedtype=POPULAR&criteria=ALLQUESTIONS).
 
@@ -60,7 +60,7 @@ Last but not least, if you wish, you can always tell your coder friends about th
 
 ## Where should I start with the code?
 
-For now, please see the [Getting Started Guide](Getting-Started) on the wiki. We will be adding more content soon. For now, please reach out to us if you have any questions.
+For now, please see the [Getting Started Guide](Getting-Started) on the wiki. We will be adding more content soon. Please reach out to us if you have any questions.
 
 ## Where are the tests?
 
@@ -80,4 +80,4 @@ The Force.com IDE is released under [Eclipse Public License 1.0](http://www.ecli
 
 ## What can I (or can’t I) do with the code?
 
-This [FAQ](https://www.eclipse.org/legal/eplfaq.php) on the Eclipse Public License could be helpful.
+You might find this [FAQ](https://www.eclipse.org/legal/eplfaq.php) on the Eclipse Public License to be helpful.
