@@ -1,8 +1,7 @@
-We are making a beta version of the Force.com IDE available for developers who are interested in trying out the latest features. If you are interested, please follow these steps:
+We are making a beta version of the Force.com IDE available so that you can try out the latest features. If you are interested in using the beta (unstable) version, please follow these steps. Please note that installing the beta version will override your current installation of the Force.com IDE; you cannot have two versions installed at the same time.
 
-1. In Eclipse, go to Help > Install New Software.
+1. In Eclipse, click **Help** > **Install New Software...**
 1. Add this new update site: http://media.developerforce.com/force-ide/beta
-1. Be sure that “Group items by category” is not selected. This is because we do not upload the older versions of the Force.com IDE to this update site; this update site only contains the latest beta (unstable) version of the IDE.
-1. Click the checkbox next to Force.com IDE.
-1. Click `Next` and proceed with the installation.
-
+1. Be sure that “Group items by category” is not selected.
+1. Select the checkbox next to “Force.com IDE.”
+1. Click **Next >** and [proceed with the installation](https://developer.salesforce.com/page/Force.com_IDE_Installation).
