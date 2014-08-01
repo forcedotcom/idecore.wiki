@@ -73,3 +73,6 @@ in the other projects.
 
 ![Launch Force.com IDE](images/launchide.png)
 
+### Additional Resources
+
+Peter Knolle's "[Extending the Force.com IDE](http://peterknolle.com/extending-the-force-com-ide/)" provides a detailed explanation of, "how to get the code, bring it into Eclipse, make changes, run the plug-in, inspect the plug-in, export it, and install it."
