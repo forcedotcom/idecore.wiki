@@ -4,4 +4,4 @@
 1. Edit the code in your fork.
 1. Send us a pull request when you are done. We'll review your code, suggest any needed changes, and merge it in.
 
-External contributors may also be required to sign a Contributor's License Agreement.
+External contributors will be required to sign a Contributor's License Agreement. You can find this file [here](https://github.com/forcedotcom/idecore/blob/master/SFDC_CLA.pdf).  Please sign, scan, and send to osscore@salesforce.com. We look forward to collaborating with you!
