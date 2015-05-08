@@ -13,7 +13,7 @@ Previously, you could right click a source and select **Force.com** > **Run Test
 
 The entry point has been changed to Run Configurations. To access this entry point, expand Run (![Eclipse Run icon](images/eclipseRunIcon.png)) and select **Run Configurations**.
 
-![Expand Run, then select Run Configurations](images/selectRunConfigurations.png)
+![Expand Run, then select Run Configurations](images/ApexTestEntryPoint.png)
 
 After navigating to Run Configurations, click Apex Test and then click New launch configuration (![New launch configuration icon](images/newLaunchConfigIcon.png)).
 
