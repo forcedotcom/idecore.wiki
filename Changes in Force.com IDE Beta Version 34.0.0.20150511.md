@@ -54,7 +54,7 @@ To re-run the tests with the same configuration, expand Run and select the short
 
 ### Not-So-Frequently Asked Questions
 
-_Q. Why don’t I see my test class when I clicked search for test classes?_  
+_Q. Why don’t I see my test class when I click search for test classes?_  
 A. Make sure the class is annotated with @IsTest or ‘testmethod’. The dialog will not show test classes that do not have static methods with one of these two annotations.
 
 _Q. What if I add/edit/delete a test class/method?_  
