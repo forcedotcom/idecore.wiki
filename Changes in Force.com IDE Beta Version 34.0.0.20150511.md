@@ -52,27 +52,27 @@ On the right hand side of Apex Test Runner view, you can select one of three tab
 
 To re-run the tests with the same configuration, expand Run and select the shortcut to the last configuration that was launched. To modify the configuration, go back to Run Configurations window.
 
-Not-So-Frequently Asked Questions
+### Not-So-Frequently Asked Questions
 
-_Q. Why don’t I see my test class when I clicked search for test classes?_
+_Q. Why don’t I see my test class when I clicked search for test classes?_  
 A. Make sure the class is annotated with @IsTest or ‘testmethod’. The dialog will not show test classes that do not have static methods with one of these two annotations.
 
-_Q. What if I add/edit/delete a test class/method?_
+_Q. What if I add/edit/delete a test class/method?_  
 A. After you add, edit, or delete, a test class or method, update the Run Configurations. Otherwise, the change may not be reflected appropriately in the test results. If you would like this to magically happen, and it would increase your productivity by exactly 133.7%, [submit an Issue on GitHub](https://github.com/forcedotcom/idecore/issues).
 
-_Q. Why do the System Debug Log and User Debug Log seem inconsistent? Sometimes, I see logs for another test class._
+_Q. Why do the System Debug Log and User Debug Log seem inconsistent? Sometimes, I see logs for another test class._  
 A. The mechanism under the hood is simply setting a trace flag before the test run and deleting the trace flag after the test run finishes. This enables Apex Log with the categories and levels you specified. We retrieve the ApexLog object after receiving the ApexTestResult object. If there are any inconsistencies with logging, the problem is most likely with trace flags. We have a trace flag improvement project in progress.
 
-_Q. What if I want to select some test classes in a project? Or some test methods in a test class? Or test methods in different test classes?_
+_Q. What if I want to select some test classes in a project? Or some test methods in a test class? Or test methods in different test classes?_  
 A. Our Force.com Eclipse plug-in is open source. You are welcome to contribute.
 
-_Q. Where is my code coverage info?_
+_Q. Where is my code coverage info?_  
 A. A teleportation mishap occurred in our laboratory and our highly trained monkeys are working hard to locate the other end of the portal. Meanwhile, [submit an Issue on GitHub](https://github.com/forcedotcom/idecore/issues) to let us know where and how in the Apex Test Runner view you would like to see the code coverage info.
 
-_Q. Why doesn’t right click do anything different to the test results tree?_
+_Q. Why doesn’t right click do anything different to the test results tree?_  
 A. Left click paid more money to achieve benevolent dictatorship.
 
-_Q. Why isn’t there anything in the Not-So-Frequently Asked Questions about cats? I insist on a cat tax!_
+_Q. Why isn’t there anything in the Not-So-Frequently Asked Questions about cats? I insist on a cat tax!_  
 A. If you find our NSFAQ inadequate, we invite you to watch [this video](https://youtu.be/dQw4w9WgXcQ).
 
 ---------------------------------------------------------------------------------------------------------
