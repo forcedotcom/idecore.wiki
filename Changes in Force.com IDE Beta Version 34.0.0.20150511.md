@@ -1,6 +1,6 @@
 The 34.0.0.20150511 beta version of the Force.com IDE includes these new features.
 
-* [Select a specific test class or test method in the test run to be executed in the background](## Select a specific test class or test method in the test run to be executed in the background)
+* [Select a specific test class or test method in the test run to be executed in the background](#select-a-specific-test-class-or-test-method-in-the-test-run-to-be-executed-in-the-background)
 * [Invoke auto-completion of system namespaces, types, and members](#invoke-auto-completion-of-system-namespaces-types-and-members)
 
 ## Select a specific test class or test method in the test run to be executed in the background
@@ -78,3 +78,41 @@ A. If you find our NSFAQ inadequate, we invite you to watch [this video](https:/
 ---------------------------------------------------------------------------------------------------------
 
 ## Invoke auto-completion of system namespaces, types, and members
+
+We are adding auto-completion support for the Apex language in v34 of the Force.com IDE. Currently, it supports completion of system namespaces, types, and members (static methods, instance methods, constructors, and properties). It derives its source of data from a Tooling API endpoint, [completions?type=apex](http://www.salesforce.com/us/developer/docs/api_tooling/Content/intro_rest_overview.htm), which is also being used by the Developer Console and other external tools. We are still improving the feature to be more context aware, but we wanted to give you, the developers, a chance to try the features out while we continue working on it.
+
+### How do I invoke auto-completion?
+
+In an Apex Editor, you can invoke Ctrl + Space and the list of completions will show up. The auto-completion is also automatically invoked when you type in a ‘.’ after a name.
+
+The screenshots below give an idea of what you can auto-complete on.
+
+![System completions](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfD1&operationContext=CHATTER&contentId=05T3000000FTODW)
+
+You can invoke it for system methods.
+
+![Local variable system completions](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfCm&operationContext=CHATTER&contentId=05T3000000FTODH)
+
+You can invoke it for local variables in the current method scope.
+
+![Local variable completion](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfDQ&operationContext=CHATTER&contentId=05T3000000FTOEK)
+
+You can invoke it for fields in the current editor.
+
+
+### How do I turn if off?
+
+If you do not like the current behavior of the auto-completion and would rather turn it off, you can do so by going to **Eclipse Preferences** > **Force.com** > **Apex Editor**.
+
+[Eclipse Preferences > Force.com > Apex Editor](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfCr&operationContext=CHATTER&contentId=05T3000000FTODM)
+
+
+### Limitations and Future Work
+
+The current implementation is limited to data provided from the Tooling API endpoint, completions?type=apex. It does not yet parse the user-defined types in the current workspace. That feature is in the works and will be available in the future. 
+
+The current implementation does not yet support chaining of expressions. Thus, if you enter mySet.get(0).<cursor>, it doesn’t intelligently understand what to complete there based on the type of the get(...) method.
+
+The current implementation only handles fields and local variables from the currently opened Apex Editor. It does not consider information available in different files. For instance, if your currently opened class has a parent class with field parentFieldA a, the auto-completion does not present that as a choice.
+
+The project is open source, and we welcome contributions and bug fixes from the open source community who have suggestions on improving any of the features.
