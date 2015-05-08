@@ -17,7 +17,7 @@ The entry point has been changed to Run Configurations. To access this entry poi
 
 After navigating to Run Configurations, click Apex Test and then click New launch configuration (![New launch configuration icon](images/newLaunchConfigIcon.png)).
 
-![Setting up a new launch configuration](images/runConfigurationsNewLaunchConfig.png)
+![Setting up a new launch configuration](images/ApexTestNewLaunchConfig.png)
 
 In this new launch configuration:
 * Set the name of the configuration. 
@@ -25,7 +25,7 @@ In this new launch configuration:
 * Leave the test class as **all classes** or select a specific test class in the previously selected Force.com project. 
 * Leave the test method as **all methods** or select a specific test method in the previously selected test class. 
 
-![Choose one test method](images/chooseTestMethod.png)
+![Choose one test method](images/ApexTestLaunchConfig.png)
 
 These configurations allow one of these test run scenarios:
 * Run all Apex test methods in all Apex test classes in a Force.com project. 
@@ -36,19 +36,19 @@ To save the launch configuration, click **Apply**. If you want to revert your la
 
 You can abort the test run by clicking the **Cancel Operation** button in the Progress view.
 
-![Cancel Operation](images/cancelOperation.png)
+![Cancel Operation](images/ApexTestCancelOperation.png)
 
 You can view the status of the test run at the bottom of the Apex Test Runner view. Hover your mouse over the status bar to view the numbers of finished and total tests.
 
-![Test run progress bar](images/testRunProgress.png)
+![Test run progress bar](images/ApexTestProgress.png)
 
 When the test run has finished, you can view the test results in the Apex Test Runner view. This view is available in both the Force.com and Debug perspectives. On the left hand side of the Apex Test Runner view, you can clear the test results, analyze the test results tree, or set the logging category and level of a test run. The first level of the test results tree is the test classes. Within each test class are the test methods. Green indicates that all test methods passed. Red indicates that the test method, or at least one test method in that test class, failed. Yellow indicates that the test method, or at least one test method in that test class, was skipped or had a compilation failure. Test outcome is based on ApexTestResult object of Tooling API (see the _[Force.com Tooling API Developer's Guide](https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling)_). Selecting a test class or test method in the tree will open the source code of that Apex test and show the Stack Trace, System Debug Log, or User Debug Log.
 
-![Select a test](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfAH&operationContext=CHATTER&contentId=05T3000000FTO5c)
+![Select a test, see the stack trace](images/ApexTestStackTrace.png)
 
 On the right hand side of Apex Test Runner view, you can select one of three tabs: Stack Trace, System Debug Log, or User Debug Log. If a test method had an issue during execution and a stack trace was produced, it will be shown in the Stack Trace tab. If Apex Log was enabled for that test run, the log will be shown in the System Debug Log tab. Additionally, if there were System.debug statements in the log, they will be shown in the User Debug Log tab. There must be a test method selected in the test results tree for any of those three tabs to display values.
 
-![System Debug Log](images/systemDebugLog.png)
+![System Debug Log](images/ApexTestDebugLog.png)
 
 To re-run the tests with the same configuration, expand Run and select the shortcut to the last configuration that was launched. To modify the configuration, go back to Run Configurations window.
 
@@ -91,7 +91,7 @@ The screenshots below give an idea of what you can auto-complete on.
 
 You can invoke it for system methods.
 
-![Local variable system completions](images/LocalVariablesSytemCompletions.png)
+![Local variable system completions](images/LocalVariableSystemCompletions.png)
 
 You can invoke it for local variables in the current method scope.
 
@@ -104,7 +104,7 @@ You can invoke it for fields in the current editor.
 
 If you do not like the current behavior of the auto-completion and would rather turn it off, you can do so by going to **Eclipse Preferences** > **Force.com** > **Apex Editor**.
 
-![Eclipse Preferences > Force.com > Apex Editor](images/PrefencesForAutoCompletion.png)
+![Eclipse Preferences > Force.com > Apex Editor](images/PreferencesForAutoCompletion.png)
 
 
 ### Current Capabilities
