@@ -107,12 +107,12 @@ If you do not like the current behavior of the auto-completion and would rather 
 ![Eclipse Preferences > Force.com > Apex Editor](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfCr&operationContext=CHATTER&contentId=05T3000000FTODM)
 
 
-### Limitations and Future Work
+### Current Capabilities
 
-The current implementation is limited to data provided from the Tooling API endpoint, completions?type=apex. It does not yet parse the user-defined types in the current workspace. That feature is in the works and will be available in the future. 
+The current implementation provides completions for all methods and types exposed from the Tooling API endpoint, completions?type=apex. We are working on making it also parse user-defined types in the current workspace. 
 
-The current implementation does not yet support chaining of expressions. Thus, if you enter mySet.get(0).\<cursor\>, it doesn’t intelligently understand what to complete there based on the type of the get(...) method.
+We are also working on support for chaining of expressions. If you enter mySet.get(0).\<cursor\>, the system does not yet understand what to complete there based on the type of the get(...) method. 
 
-The current implementation only handles fields and local variables from the currently opened Apex Editor. It does not consider information available in different files. For instance, if your currently opened class has a parent class with field parentFieldA a, the auto-completion does not present that as a choice.
+The current implementation handles fields and local variables from the currently open Apex Editor. It does not consider information available in different files. For instance, if your currently open class has a parent class with field parentFieldA a, the auto-completion does not present that as a choice. 
 
-The project is open source, and we welcome contributions and bug fixes from the open source community who have suggestions on improving any of the features.
+The project is open source, and we welcome contributions and bug fixes from the open source community who have suggestions on improving any of the features. 
