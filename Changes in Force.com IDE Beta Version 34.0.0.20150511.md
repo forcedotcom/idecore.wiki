@@ -109,7 +109,7 @@ If you do not like the current behavior of the auto-completion and would rather 
 
 ### Current Capabilities
 
-The current implementation provides completions for all methods and types exposed from the Tooling API endpoint, completions?type=apex. We are working on making it also parse user-defined types in the current workspace. 
+The current implementation provides completions for all methods and types exposed from the Tooling API endpoint, completions?type=apex. User-defined types are not currently shown in the completion pop-up. 
 
 We are also working on support for chaining of expressions. If you enter mySet.get(0).\<cursor\>, the system does not yet understand what to complete there based on the type of the get(...) method. 
 
