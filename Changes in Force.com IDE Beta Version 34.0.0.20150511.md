@@ -9,7 +9,7 @@ We’ve made changes to the way you enqueue and view the results of Apex tests. 
 
 Previously, you could right click a source and select Force.com > Run Tests. This option is no longer available.
 
-
+![Old test run UI](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005Of73&operationContext=CHATTER&contentId=05T3000000FTNxO)
 
 The entry point has been changed to Run Configurations. To access this entry point, expand Run () and select Run Configurations.
 
