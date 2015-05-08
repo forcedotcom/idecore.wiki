@@ -11,36 +11,36 @@ Previously, you could right click a source and select **Force.com** > **Run Test
 
 ![Old test run UI](images/runTestsOld.png)
 
-The entry point has been changed to Run Configurations. To access this entry point, expand Run (![Eclipse Run icon](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OYjy&operationContext=CHATTER&contentId=05T3000000FSzcq)) and select **Run Configurations**.
+The entry point has been changed to Run Configurations. To access this entry point, expand Run (![Eclipse Run icon](images/eclipseRunIcon.png)) and select **Run Configurations**.
 
-![Expand Run, then select Run Configurations](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005Of9E&operationContext=CHATTER&contentId=05T3000000FTO3R)
+![Expand Run, then select Run Configurations](images/selectRunConfigurations.png)
 
-After navigating to Run Configurations, click Apex Test and then click New launch configuration (![New launch configuration icon](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OYkN&operationContext=CHATTER&contentId=05T3000000FSzew)).
+After navigating to Run Configurations, click Apex Test and then click New launch configuration (![New launch configuration icon](images/newLaunchConfigIcon.png)).
 
-![Setting up a new launch configuration](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005Of9T&operationContext=CHATTER&contentId=05T3000000FTO3g)
+![Setting up a new launch configuration](images/runConfigurationsNewLaunchConfig.png)
 
 In this new launch configuration:
-1. Set the name of the configuration.
-1. Select a Force.com project.
-1. Leave the test class as **all classes** or select a specific test class in the previously selected Force.com project.
-1. Leave the test method as **all methods** or select a specific test method in the previously selected test class.
+1. Set the name of the configuration. 
+1. Select a Force.com project. 
+1. Leave the test class as **all classes** or select a specific test class in the previously selected Force.com project. 
+1. Leave the test method as **all methods** or select a specific test method in the previously selected test class. 
 
-![Choose one test method](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005Of9i&operationContext=CHATTER&contentId=05T3000000FTO40)
+![Choose one test method](images/chooseTestMethod.png)
 
 These configurations allow one of these test run scenarios:
-* Run all Apex test methods in all Apex test classes in a Force.com project.
-* Run all Apex test methods in one Apex test class in a Force.com project.
-* Run one Apex test method in one Apex test class in a Force.com project.
+* Run all Apex test methods in all Apex test classes in a Force.com project. 
+* Run all Apex test methods in one Apex test class in a Force.com project. 
+* Run one Apex test method in one Apex test class in a Force.com project. 
 
 To save the launch configuration, click **Apply**. If you want to revert your launch configuration to the last saved state, click **Revert**. To execute the test run, click **Run**.
 
 You can abort the test run by clicking the **Cancel Operation** button in the Progress view.
 
-![Cancel Operation](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005Of9s&operationContext=CHATTER&contentId=05T3000000FTO4P)
+![Cancel Operation](images/cancelOperation.png)
 
 You can view the status of the test run at the bottom of the Apex Test Runner view. Hover your mouse over the status bar to view the numbers of finished and total tests.
 
-![Test run progress bar](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfAC&operationContext=CHATTER&contentId=05T3000000FTO5I)
+![Test run progress bar](images/testRunProgress.png)
 
 When the test run has finished, you can view the test results in the Apex Test Runner view. This view is available in both the Force.com and Debug perspectives. On the left hand side of the Apex Test Runner view, you can clear the test results, analyze the test results tree, or set the logging category and level of a test run. The first level of the test results tree is the test classes. Within each test class are the test methods. Green indicates that all test methods passed. Red indicates that the test method, or at least one test method in that test class, failed. Yellow indicates that the test method, or at least one test method in that test class, was skipped or had a compilation failure. Test outcome is based on ApexTestResult object of Tooling API (see the _[Force.com Tooling API Developer's Guide](https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling)_). Selecting a test class or test method in the tree will open the source code of that Apex test and show the Stack Trace, System Debug Log, or User Debug Log.
 
@@ -48,7 +48,7 @@ When the test run has finished, you can view the test results in the Apex Test R
 
 On the right hand side of Apex Test Runner view, you can select one of three tabs: Stack Trace, System Debug Log, or User Debug Log. If a test method had an issue during execution and a stack trace was produced, it will be shown in the Stack Trace tab. If Apex Log was enabled for that test run, the log will be shown in the System Debug Log tab. Additionally, if there were System.debug statements in the log, they will be shown in the User Debug Log tab. There must be a test method selected in the test results tree for any of those three tabs to display values.
 
-![System Debug Log](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfAW&operationContext=CHATTER&contentId=05T3000000FTO66)
+![System Debug Log](images/systemDebugLog.png)
 
 To re-run the tests with the same configuration, expand Run and select the shortcut to the last configuration that was launched. To modify the configuration, go back to Run Configurations window.
 
@@ -87,15 +87,15 @@ In an Apex Editor, you can invoke Ctrl + Space and the list of completions will 
 
 The screenshots below give an idea of what you can auto-complete on.
 
-![System completions](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfD1&operationContext=CHATTER&contentId=05T3000000FTODW)
+![System completions](images/SystemCompletions.png)
 
 You can invoke it for system methods.
 
-![Local variable system completions](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfCm&operationContext=CHATTER&contentId=05T3000000FTODH)
+![Local variable system completions](images/LocalVariableSystemCompletion.png)
 
 You can invoke it for local variables in the current method scope.
 
-![Local variable completion](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfDQ&operationContext=CHATTER&contentId=05T3000000FTOEK)
+![Local variable completion](images/LocalVariableCompletion.png)
 
 You can invoke it for fields in the current editor.
 
@@ -104,14 +104,14 @@ You can invoke it for fields in the current editor.
 
 If you do not like the current behavior of the auto-completion and would rather turn it off, you can do so by going to **Eclipse Preferences** > **Force.com** > **Apex Editor**.
 
-![Eclipse Preferences > Force.com > Apex Editor](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfCr&operationContext=CHATTER&contentId=05T3000000FTODM)
+![Eclipse Preferences > Force.com > Apex Editor](images/PrefencesForAutoCompletion.png)
 
 
 ### Current Capabilities
 
 The current implementation provides completions for all methods and types exposed from the Tooling API endpoint, completions?type=apex. User-defined types are not currently shown in the completion pop-up. 
 
-We are also working on support for chaining of expressions. If you enter mySet.get(0).\<cursor\>, the system does not yet understand what to complete there based on the type of the get(...) method. 
+Chaining of expressions is not currently supported. If you enter mySet.get(0).\<cursor\>, the system does not yet understand what to complete there based on the type of the get(...) method. 
 
 The current implementation handles fields and local variables from the currently open Apex Editor. It does not consider information available in different files. For instance, if your currently open class has a parent class with field parentFieldA a, the auto-completion does not present that as a choice. 
 
