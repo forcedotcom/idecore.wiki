@@ -21,9 +21,9 @@ After navigating to Run Configurations, click Apex Test and then click New launc
 
 In this new launch configuration:
 1. Set the name of the configuration. 
-1. Select a Force.com project. 
-1. Leave the test class as **all classes** or select a specific test class in the previously selected Force.com project. 
-1. Leave the test method as **all methods** or select a specific test method in the previously selected test class. 
+2. Select a Force.com project. 
+3. Leave the test class as **all classes** or select a specific test class in the previously selected Force.com project. 
+4. Leave the test method as **all methods** or select a specific test method in the previously selected test class. 
 
 ![Choose one test method](images/chooseTestMethod.png)
 
