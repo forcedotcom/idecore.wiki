@@ -91,7 +91,7 @@ The screenshots below give an idea of what you can auto-complete on.
 
 You can invoke it for system methods.
 
-![Local variable system completions](images/LocalVariablesSytemCompletion.png)
+![Local variable system completions](images/LocalVariablesSytemCompletions.png)
 
 You can invoke it for local variables in the current method scope.
 
