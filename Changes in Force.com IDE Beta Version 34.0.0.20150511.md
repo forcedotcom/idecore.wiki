@@ -104,14 +104,14 @@ You can invoke it for fields in the current editor.
 
 If you do not like the current behavior of the auto-completion and would rather turn it off, you can do so by going to **Eclipse Preferences** > **Force.com** > **Apex Editor**.
 
-[Eclipse Preferences > Force.com > Apex Editor](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfCr&operationContext=CHATTER&contentId=05T3000000FTODM)
+![Eclipse Preferences > Force.com > Apex Editor](https://org62--c.na1.content.force.com/sfc/servlet.shepherd/version/renditionDownload?rendition=THUMB720BY480&versionId=06830000005OfCr&operationContext=CHATTER&contentId=05T3000000FTODM)
 
 
 ### Limitations and Future Work
 
 The current implementation is limited to data provided from the Tooling API endpoint, completions?type=apex. It does not yet parse the user-defined types in the current workspace. That feature is in the works and will be available in the future. 
 
-The current implementation does not yet support chaining of expressions. Thus, if you enter mySet.get(0).<cursor>, it doesn’t intelligently understand what to complete there based on the type of the get(...) method.
+The current implementation does not yet support chaining of expressions. Thus, if you enter mySet.get(0).\<cursor\>, it doesn’t intelligently understand what to complete there based on the type of the get(...) method.
 
 The current implementation only handles fields and local variables from the currently opened Apex Editor. It does not consider information available in different files. For instance, if your currently opened class has a parent class with field parentFieldA a, the auto-completion does not present that as a choice.
 
