@@ -1,4 +1,4 @@
-To install the beta version of the Force.com IDE, follow these instructions: [https://github.com/forcedotcom/idecore/wiki/Downloading-the-Beta-Version-of-the-Force.com-IDE](https://github.com/forcedotcom/idecore/wiki/Downloading-the-Beta-Version-of-the-Force.com-IDE)
+To install the beta version of the Force.com IDE, follow these instructions: [Downloading the Beta Version of the Force.com IDE](https://github.com/forcedotcom/idecore/wiki/Downloading-the-Beta-Version-of-the-Force.com-IDE)
 
 Changes in the sandbox-release beta version of Force.com IDE v37.0 include the following.
 
