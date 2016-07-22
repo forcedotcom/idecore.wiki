@@ -9,7 +9,7 @@ We're making a beta version of the Force.com IDE available so that you can try o
    For information about the Apex Debugger, check out our [documentation](https://developer.salesforce.com/docs/atlas.en-us.eclipse.meta/eclipse/debugger_overview.htm).
 1. If you want to install support for Lightning Components, select the checkbox next to "Force.com Lightning Support."
 1. Click **Next >** and [proceed with the installation](https://developer.salesforce.com/page/Force.com_IDE_Installation).
-1. If you see a warning dialog about installing software that contains unsigned content, click OK to proceed.
+1. Note: If you choose to install support for Lightning components, you will see a warning dialog about installing software that contains unsigned content. We are bundling third-party plug-ins to support Lightning components. Salesforce does not own these third-party plug-ins and, hence, we don't sign them. You may click OK to proceed. 
 
 ![Security Warning](images/unsignedContentDialog.png)
 
