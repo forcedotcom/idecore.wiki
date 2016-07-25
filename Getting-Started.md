@@ -20,10 +20,25 @@ Eclipse 3.x versions. Eventually, the goal is to migrate
 completely to the E4 Platform.
 
 You should download the Eclipse IDE for RCP and RAP Developers from
-http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/mars1.
+http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/mars2.
 
 Regardless of which version of Eclipse you use, ensure that you are
-building with Java 8 (we are deprecating support for Java 6).
+building with Java 8.
+
+### Install Maven Connectors
+
+The Force.com IDE uses [Tycho](https://eclipse.org/tycho/) as its build
+system. Tycho is maven-centric. Unfortunately, Eclipse has some issues
+with certain lifecycles in Maven. To make those lifecycles work, we
+need to install some connectors that adapt them.
+
+1. Navigate to Preferences > Maven > Discovery.
+1. Click on the "Open Catalog" button.
+![m2e discovery](images/m2eDiscovery.png)
+1. Search for "Tycho" and select it.
+![Tycho Connector](images/tychoConnector.png)
+1. Follow the installation instructions and, when prompted, restart
+   Eclipse.
 
 ### Import Projects
 
@@ -32,8 +47,8 @@ building with Java 8 (we are deprecating support for Java 6).
    ensures that you can set up a new Target Platform for the plug-ins
 and not interfere with your other projects.
 1. In Eclipse, choose **File** > **Import** > **General** > **Existing
-   Projects into Workspace**. Import the projects from your cloned Git
-repository.p
+   Projects into Workspace**. Import the projects from your cloned Gpit
+repository.
 
 Select all of the projects from this ide.core repository. These are the
 plug-ins that power the Force.com IDE. If you are an internal committer,
@@ -47,7 +62,7 @@ that are available in Eclipse 4.5 (and not something that's only available in a
 later version of Eclipse). For more information see [PDE/Target
 Definition](http://wiki.eclipse.org/PDE/Target_Definitions).
 
-1. Open the file ForceIDE_Eclipse45.target in Eclipse.
+1. Open the file com.salesforce.ide.targetdefinition.target in Eclipse.
 1. Wait patiently for the list of plug-ins and features to refresh. You
    **must** let this step complete before you proceed. You can monitor
 the progress in the bottom right corner of your screen.
@@ -55,13 +70,10 @@ the progress in the bottom right corner of your screen.
    Platform** link in the upper right corner of the editor (see
 screenshot below). This will import the necessary prerequisite plug-ins
 for you. This takes about 5 minutes.
-1. At this point, the workspace will build successfully, albeit with
-   many warnings. You might notice that we are importing some plug-ins
-(such as SWTBot) that are not directly referenced from ide.core. That's
-correct. These are the plug-ins that are required for the tests in the
-other projects.
 
 ![Set as target platform](images/targetplatform.png)
+
+
 
 ### Launch the Force.com IDE
 
