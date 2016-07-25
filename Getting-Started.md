@@ -25,7 +25,7 @@ http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/mars2.
 Regardless of which version of Eclipse you use, ensure that you are
 building with Java 8.
 
-### Install Maven Connectors
+### Install Maven Connector
 
 The Force.com IDE uses [Tycho](https://eclipse.org/tycho/) as its build
 system. Tycho is maven-centric. Unfortunately, Eclipse has some issues
@@ -47,7 +47,7 @@ need to install some connectors that adapt them.
    ensures that you can set up a new Target Platform for the plug-ins
 and not interfere with your other projects.
 1. In Eclipse, choose **File** > **Import** > **General** > **Existing
-   Projects into Workspace**. Import the projects from your cloned Gpit
+   Projects into Workspace**. Import the projects from your cloned Git
 repository.
 
 Select all of the projects from this ide.core repository. These are the
