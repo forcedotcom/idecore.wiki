@@ -15,9 +15,9 @@ Edition](http://www.qualityeclipse.com/).
 
 We are using Eclipse Mars 4.5 as our target platform. As long as we are
 not using any special features, we should be able to easily support all
-Eclipse 4.x versions. We are no longer able to support the older
-Eclipse 3.x versions. Eventually, the goal is to migrate
-completely to the E4 Platform.
+Eclipse 4.x versions. We are no longer able to support the older Eclipse
+3.x versions. Eventually, the goal is to migrate completely to the E4
+Platform.
 
 You should download the Eclipse IDE for RCP and RAP Developers from
 http://www.eclipse.org/downloads/packages/eclipse-rcp-and-rap-developers/mars2.
@@ -32,7 +32,7 @@ system. Tycho is maven-centric. Unfortunately, Eclipse has some issues
 with certain lifecycles in Maven. To make those lifecycles work, we
 need to install some connectors that adapt them.
 
-1. Navigate to Preferences > Maven > Discovery.
+1. In Eclipse, navigate to Preferences > Maven > Discovery.
 1. Click on the "Open Catalog" button.
 ![m2e discovery](images/m2eDiscovery.png)
 1. Search for "Tycho" and select it.
@@ -70,9 +70,13 @@ the progress in the bottom right corner of your screen.
    Platform** link in the upper right corner of the editor (see
 screenshot below). This will import the necessary prerequisite plug-ins
 for you. This takes about 5 minutes.
+1. At this point, the workspace will build successfully, albeit with
+   many warnings. You might notice that we are importing some plug-ins
+(such as SWTBot) that are not directly referenced from ide.core. That's
+correct. These are the plug-ins that are required for the tests in the
+other projects.
 
 ![Set as target platform](images/targetplatform.png)
-
 
 
 ### Launch the Force.com IDE
@@ -84,10 +88,3 @@ for you. This takes about 5 minutes.
 
 ![Launch Force.com IDE](images/launchide.png)
 
-### Additional Resources
-
-Peter Knolle's "[Extending the Force.com
-IDE](http://peterknolle.com/extending-the-force-com-ide/)" provides a
-detailed explanation of, "how to get the code, bring it into Eclipse,
-make changes, run the plug-in, inspect the plug-in, export it, and
-install it."
