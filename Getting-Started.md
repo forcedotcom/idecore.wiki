@@ -32,7 +32,7 @@ system. Tycho is maven-centric. Unfortunately, Eclipse has some issues
 with certain lifecycles in Maven. To make those lifecycles work, we
 need to install some connectors that adapt them.
 
-1. In Eclipse, navigate to Preferences > Maven > Discovery.
+1. In Eclipse, navigate to **Preferences** > **Maven** > **Discovery**.
 1. Click on the "Open Catalog" button.
 ![m2e discovery](images/m2eDiscovery.png)
 1. Search for "Tycho" and select it.
