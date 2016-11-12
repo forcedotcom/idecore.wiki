@@ -87,3 +87,12 @@ other projects.
 
 ![Launch Force.com IDE](images/launchide.png)
 
+### Building an external version
+
+1. Ensure that you have Maven 3 installed.
+1. Open a terminal.
+1. In the directory where you clone ide.core, issue `mvn clean package -Dexternal=true`.
+   The first time you do this, it will take a long time (around 20 
+   minutes), where Maven attempts to download all the required packages.
+1. After the previous step completes, you have an installable set of plug-ins at
+   com.salesforce.ide.repository.external/target/repository
