@@ -91,8 +91,14 @@ other projects.
 
 1. Ensure that you have Maven 3 installed.
 1. Open a terminal.
-1. In the directory where you clone ide.core, issue `mvn clean package -Dexternal=true`.
-   The first time you do this, it will take a long time (around 20 
-   minutes), where Maven attempts to download all the required packages.
+1. In the directory where you cloned ide.core, issue 
+   `mvn clean package -Dexternal=true`. The first time you do this, it
+   will take a long time (around 20 minutes), where Maven attempts to 
+   download all the required packages.
 1. After the previous step completes, you have an installable set of plug-ins at
    com.salesforce.ide.repository.external/target/repository
+
+Here is a screencast that illustrates the steps:
+
+<iframe src="https://player.vimeo.com/video/191250875" width="640" height="480" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+<p><a href="https://vimeo.com/191250875">How to build the Force.com IDE</a> from <a href="https://vimeo.com/user48778434">Nick Chen</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
