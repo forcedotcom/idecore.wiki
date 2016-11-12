@@ -62,7 +62,7 @@ that are available in Eclipse 4.5 (and not something that's only available in a
 later version of Eclipse). For more information see [PDE/Target
 Definition](http://wiki.eclipse.org/PDE/Target_Definitions).
 
-1. Open the file com.salesforce.ide.targetdefinition.target in Eclipse.
+1. Open the file com.salesforce.ide.targetdefinition.external.target in Eclipse.
 1. Wait patiently for the list of plug-ins and features to refresh. You
    **must** let this step complete before you proceed. You can monitor
 the progress in the bottom right corner of your screen.
@@ -77,7 +77,6 @@ correct. These are the plug-ins that are required for the tests in the
 other projects.
 
 ![Set as target platform](images/targetplatform.png)
-
 
 ### Launch the Force.com IDE
 
